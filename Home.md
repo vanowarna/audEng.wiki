@@ -2,8 +2,8 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 
 > Course web: https://web2.ee.pdn.ac.lk/courses/ee599-audio-engineering-and-acoustics
 
-***
 
-### Activities 
+
+### **Activities**
 
 <a href="https://github.com/vanowarna/audEng/wiki/Pitch-Estimation"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge"></a>
