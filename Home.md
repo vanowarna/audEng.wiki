@@ -4,7 +4,6 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 
 ***
 ## Activities 
+![Static Badge](https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge&link=https%3A%2F%2Fwww.google.com%2F)
 
-![Tag](https://img.shields.io/badge/PIC-16F84A-brightgreen) ![Tag](https://img.shields.io/static/v1?label=4-BIT&message=TRANSCEIVER&color=white) ![Tag](https://img.shields.io/static/v1?label=SCRIPT&message=ASSEMBLY&color=green&logo=assemblyscript)
-<br>
-![Tag](https://img.shields.io/static/v1?label=EE322&message=EMBEDDED_SYSTEM_DESIGN&color=blue) ![Tag](https://img.shields.io/static/v1?label=E17&message=DEEE&color=maroon) ![Tag](https://img.shields.io/static/v1?label=FoE&message=UoP&color=yellow)
+
