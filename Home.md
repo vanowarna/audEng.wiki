@@ -4,6 +4,6 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 
 ***
 <br>
-## Activities 
-<br>
-<a href="https://www.linkedin.com/in/vanowarna/"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge"></a>
+
+### Activities 
+<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Estimation"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge"></a>
