@@ -6,4 +6,5 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 ## Activities 
 ![Static Badge](https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge&link=https%3A%2F%2Fwww.google.com%2F)
 
+<img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge&link=https%3A%2F%2Fwww.google.com%2F">
 
