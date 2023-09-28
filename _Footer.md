@@ -1,1 +1,2 @@
-<center> © 2023 | EE599 AUDIO ENGINEERING AND ACOUSTICS | VANODHYA WARNASOORIYA </center>
+<center> © 2023 | EE599 AUDIO ENGINEERING AND ACOUSTICS | VANODHYA WARNASOORIYA </center><br>
+<center><a href="https://www.linkedin.com/in/vanowarna/"><img src="https://img.shields.io/static/v1?label=Contributor&message=Vanodhya Warnasooriya&color=blue&logo=linkedin" /></a></center>
