@@ -28,4 +28,18 @@ PDF version with the script and results <br>
 
 ## Results
 
-![image](https://github.com/vanowarna/audEng/assets/55307326/d2f1b8a8-0ea7-40c6-a58f-71dac8026a4a)
+### Pitch estimation for the given Audio file
+<table width="100%" border="0">
+  <tr>    
+  <td><img src="https://github.com/vanowarna/audEng/blob/main/images/1_1.png" alt="Original Audio" align="center" /></td>
+  <td><img src="https://github.com/vanowarna/audEng/blob/main/images/1_2.png" alt="Pitch Estimation" align="center" /></td>
+  </tr>
+</table>
+
+### Pitch estimation for a Selected Song
+<table width="100%" border="0">
+  <tr>    
+  <td><img src="https://github.com/vanowarna/audEng/blob/main/images/1_3.png" alt="Original Audio" align="center" /></td>
+  <td><img src="https://github.com/vanowarna/audEng/blob/main/images/1_4.png" alt="Pitch Estimation" align="center" /></td>
+  </tr>
+</table>
