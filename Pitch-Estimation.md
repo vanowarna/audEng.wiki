@@ -35,6 +35,7 @@ PDF version with the script and results <br>
   <td><img src="https://github.com/vanowarna/audEng/blob/main/images/1_2.png" alt="Pitch Estimation" align="center" /></td>
   </tr>
 </table>
+<br>
 
 ### Pitch estimation for a Selected Song
 <table width="100%" border="0">
