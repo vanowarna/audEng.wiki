@@ -6,8 +6,19 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 
 ### **Activities**
 
-<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Estimation-Algorithm"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation_Algorithm-brightgreen?style=for-the-badge"></a>⠀<br>
-<a href="https://github.com/vanowarna/audEng/wiki/Song-Genre-Visualization-and-Classification"><img alt="Static Badge" src="https://img.shields.io/badge/Song_Genre_Visualisation_and_Classification-red?style=for-the-badge"></a> <br>
-<a href="https://github.com/vanowarna/audEng/wiki/Reverberation-Modeling-using-Odeon"><img alt="Static Badge" src="https://img.shields.io/badge/Reverberation_Modeling_using_Odeon-red?style=for-the-badge"></a> <br>
-<a href="https://github.com/vanowarna/audEng/wiki/Acoustic-Scene-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Acoustic_Scene_Analysis-red?style=for-the-badge"></a> <br>
-<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Shifting-(Real%E2%80%90time)"><img alt="Static Badge" src="https://img.shields.io/badge/Real_time_Pitch_Shifting-brightgreen?style=for-the-badge"></a>⠀<br>
+<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Estimation-Algorithm"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation_Algorithm-brightgreen?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Song-Genre-Visualization-and-Classification"><img alt="Static Badge" src="https://img.shields.io/badge/Song_Genre_Visualisation_and_Classification-red?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Reverberation-Modeling-using-Odeon"><img alt="Static Badge" src="https://img.shields.io/badge/Reverberation_Modeling_using_Odeon-brightgreen?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Acoustic-Scene-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Acoustic_Scene_Analysis-red?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Shifting-(Real%E2%80%90time)"><img alt="Static Badge" src="https://img.shields.io/badge/Real_time_Pitch_Shifting-brightgreen?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Audio-Equalization-Design"><img alt="Static Badge" src="https://img.shields.io/badge/Audio_Equalization_Design-red?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Frequency-Response-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Frequency_Response_Analysis-brightgreen?style=for-the-badge"></a>
+
+<a href="https://github.com/vanowarna/audEng/wiki/Impulse-Response-Measurement"><img alt="Static Badge" src="https://img.shields.io/badge/Impulse_Response_Measurement-red?style=for-the-badge"></a>
+
