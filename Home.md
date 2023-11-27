@@ -6,5 +6,5 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 
 ### **Activities**
 
-<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Estimation"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation-brightgreen?style=for-the-badge"></a>⠀⠀
-<a href="https://github.com/vanowarna/audEng/wiki/BPM-Estimation"><img alt="Static Badge" src="https://img.shields.io/badge/BPM_Estimation-red?style=for-the-badge"></a>
+<a href="https://github.com/vanowarna/audEng/wiki/Pitch-Estimation"><img alt="Static Badge" src="https://img.shields.io/badge/Pitch_Estimation_Algorithm-brightgreen?style=for-the-badge"></a>⠀<br>
+<a href="https://github.com/vanowarna/audEng/wiki/BPM-Estimation"><img alt="Static Badge" src="https://img.shields.io/badge/Song_Genre_Visualisation_and_Classification-red?style=for-the-badge"></a> <br>
