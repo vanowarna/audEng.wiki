@@ -1,3 +1,12 @@
+# Table of Contents
+
+- [Autocorrelation](#autocorrelation)
+- [FFT for Pitch Estimation](#fft-for-pitch-estimation)
+- [Linear Predictive Coding (LPC)](#linear-predictive-coding-lpc)
+- [YIN (YIN is Not) Algorithm](#yin-yin-is-not-algorithm)
+
+***
+
 # Autocorrelation
 
 Autocorrelation is a pitch estimation method that involves calculating the similarity between a signal and its delayed versions. The algorithm computes the autocorrelation function, which is the sum of products of signal samples at different time lags. Peaks in this function correspond to the periodicity in the signal. By identifying the first prominent peak, excluding the trivial peak at lag 0, the algorithm extracts the fundamental frequency or pitch period of the signal.
