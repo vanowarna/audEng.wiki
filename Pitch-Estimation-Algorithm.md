@@ -1,6 +1,4 @@
-
-
-# Table of Contents
+**Table of Contents**
 
 - [Autocorrelation](#autocorrelation)
 - [FFT for Pitch Estimation](#fft-for-pitch-estimation)
