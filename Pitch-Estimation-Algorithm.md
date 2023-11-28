@@ -6,6 +6,7 @@
 - [FFT for Pitch Estimation](#fft-for-pitch-estimation)
 - [Linear Predictive Coding (LPC)](#linear-predictive-coding-lpc)
 - [YIN (YIN is Not) Algorithm](#yin-yin-is-not-algorithm)
+- [Discussion](#discussion)
 
 ⚠️ Here the pitch estimation was done on a slice of a sample audio provided (from 0.4 sec to 1.2 sec in the Original clip). <br>
 <p align="center"><img src="https://github.com/vanowarna/audEng/raw/main/images/1_1.png" alt="Original Audio" width="40%"></p>
@@ -66,5 +67,42 @@ Please find the MATLAB script from the below link <br><a href="https://github.co
 <img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_yin_algorithm.jpg" width="40%">
 
 # Discussion
+
+## Autocorrelation
+
+- The autocorrelation-based pitch estimation method exhibits a reasonably wide range of pitch values.
+- Mean and median values are significantly lower than the ground truth (354Hz).
+- The standard deviation is relatively high, suggesting potential inconsistency.
+- Potential sensitivity to noise may impact accuracy.
+
+## FFT
+
+- The FFT method shows a large range of pitch values, with a tendency to overestimate.
+- Mean and median values are notably higher than the ground truth.
+- High standard deviation indicates sensitivity to signal variations and noise.
+- Potential influence from harmonics may affect accuracy.
+
+## LPC
+
+- The LPC method displays a wide range of pitch values with a tendency to overestimate.
+- Mean and median values are significantly higher than the ground truth.
+- Variability in pitch estimates suggests sensitivity to spectral characteristics.
+- Performance in pitch estimation may vary based on input signal characteristics.
+
+## YIN
+
+- The YIN algorithm consistently provides a pitch value of 350Hz throughout frames.
+- The unexpected constant pitch may indicate an implementation or integration issue.
+- Very low standard deviation and range suggest a lack of sensitivity.
+- Further investigation into the YIN algorithm is needed to understand and address this behavior.
+
+## Overall Comparison
+
+- Autocorrelation and FFT exhibit wider ranges but potential inaccuracies.
+- LPC and FFT tend to overestimate pitch consistently.
+- YIN consistently provides a constant pitch, indicating a potential issue.
+
+In summary, each algorithm has strengths and limitations. Autocorrelation and FFT show wider ranges, potentially affected by noise and harmonics. LPC and FFT tend to overestimate pitch. YIN exhibits unexpected constant pitch values, requiring further investigation into the algorithm's implementation.
+
 
 
