@@ -8,7 +8,7 @@
 - [YIN (YIN is Not) Algorithm](#yin-yin-is-not-algorithm)
 
 ⚠️ Here the pitch estimation was done on a slice of a sample audio provided (from 0.4 sec to 1.2 sec in the Original clip). <br>
-<p align="center"><img src="https://github.com/vanowarna/audEng/raw/main/images/1_1.png" alt="Original Audio" width="30%"></p>
+<p align="center"><img src="https://github.com/vanowarna/audEng/raw/main/images/1_1.png" alt="Original Audio" width="40%"></p>
 
 ***
 
@@ -21,7 +21,7 @@ Autocorrelation is a pitch estimation method that involves calculating the simil
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/autocorrelation_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_autocorrelation.jpg" width="35%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_autocorrelation.jpg" width="40%">
 
 ---
 
@@ -34,8 +34,8 @@ The Fast Fourier Transform (FFT) is a widely used method for pitch estimation. I
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/fft_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm.jpg" width="35%">
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm_3d.jpg" width="35%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm.jpg" width="40%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm_3d.jpg" width="40%">
 
 
 ---
@@ -49,7 +49,7 @@ Linear Predictive Coding (LPC) is employed for modeling the spectral envelope of
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/lpc_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_lpc_algorithm.jpg" width="35%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_lpc_algorithm.jpg" width="40%">
 
 
 ---
@@ -63,7 +63,7 @@ The YIN algorithm is tailored for musical pitch detection and is known for its r
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/yin_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_yin_algorithm.jpg" width="35%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_yin_algorithm.jpg" width="40%">
 
 # Discussion
 
