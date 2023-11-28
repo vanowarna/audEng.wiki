@@ -7,7 +7,7 @@
 - [Discussion](#discussion)
 
 ⚠️ Here the pitch estimation was done on a slice of a sample audio provided (from 0.4 sec to 1.2 sec in the Original clip). <br>
-<p align="center"><img src="https://github.com/vanowarna/audEng/raw/main/images/1_1.png" alt="Original Audio" width="40%"></p>
+<p align="center"><img src="https://github.com/vanowarna/audEng/raw/main/images/1_1.png" alt="Original Audio" width="50%"></p>
 
 ***
 
@@ -20,7 +20,7 @@ Autocorrelation is a pitch estimation method that involves calculating the simil
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/autocorrelation_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_autocorrelation.jpg" width="40%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_autocorrelation.jpg" width="50%">
 
 ---
 
@@ -33,8 +33,8 @@ The Fast Fourier Transform (FFT) is a widely used method for pitch estimation. I
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/fft_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm.jpg" width="40%">
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm_3d.jpg" width="40%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm.jpg" width="50%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_fft_algorithm_3d.jpg" width="50%">
 
 
 ---
@@ -48,7 +48,7 @@ Linear Predictive Coding (LPC) is employed for modeling the spectral envelope of
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/lpc_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_lpc_algorithm.jpg" width="40%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_lpc_algorithm.jpg" width="50%">
 
 
 ---
@@ -62,32 +62,32 @@ The YIN algorithm is tailored for musical pitch detection and is known for its r
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%201/yin_algorithm.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 ⠀
 ## Results
-<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_yin_algorithm.jpg" width="40%">
+<img src="https://github.com/vanowarna/audEng/blob/main/images/activity_1_yin_algorithm.jpg" width="50%">
 
 # Discussion
 
-## Autocorrelation
+## Autocorrelation Algorithm 
 
 - The autocorrelation-based pitch estimation method exhibits a reasonably wide range of pitch values.
 - Mean and median values are significantly lower than the ground truth (354Hz).
 - The standard deviation is relatively high, suggesting potential inconsistency.
 - Potential sensitivity to noise may impact accuracy.
 
-## FFT
+## FFT Algorithm
 
 - The FFT method shows a large range of pitch values, with a tendency to overestimate.
 - Mean and median values are notably higher than the ground truth.
 - High standard deviation indicates sensitivity to signal variations and noise.
 - Potential influence from harmonics may affect accuracy.
 
-## LPC
+## LPC Algorithm
 
 - The LPC method displays a wide range of pitch values with a tendency to overestimate.
 - Mean and median values are significantly higher than the ground truth.
 - Variability in pitch estimates suggests sensitivity to spectral characteristics.
 - Performance in pitch estimation may vary based on input signal characteristics.
 
-## YIN
+## YIN Algorithm
 
 - The YIN algorithm consistently provides a pitch value of 350Hz throughout frames.
 - The unexpected constant pitch may indicate an implementation or integration issue.
