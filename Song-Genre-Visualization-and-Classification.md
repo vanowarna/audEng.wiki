@@ -36,7 +36,7 @@ Boxplots were used to visualize the distribution of each audio feature within ea
 
 ## Script
 
-Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%202/song_genre_v2.ipynb"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
+Please find the Python script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%202/song_genre_v2.ipynb"><img alt="Static Badge" src="https://img.shields.io/badge/Python_Script-blue?style=for-the-badge"></a>
 
 ## Results
 
