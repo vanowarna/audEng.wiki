@@ -12,13 +12,13 @@ Welcome to my portfolio, a comprehensive compilation of my exploration and achie
 
 <a href="https://github.com/vanowarna/audEng/wiki/Reverberation-Modeling-using-Odeon"><img alt="Static Badge" src="https://img.shields.io/badge/Reverberation_Modeling_using_Odeon-yellowgreen?style=for-the-badge"></a>
 
-<a href="https://github.com/vanowarna/audEng/wiki/Acoustic-Scene-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Acoustic_Scene_Analysis-yellow?style=for-the-badge"></a>
+⚠️ <a href="https://github.com/vanowarna/audEng/wiki/Acoustic-Scene-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Acoustic_Scene_Analysis-yellow?style=for-the-badge"></a>
 
 <a href="https://github.com/vanowarna/audEng/wiki/Pitch-Shifting-(Real%E2%80%90time)"><img alt="Static Badge" src="https://img.shields.io/badge/Real_time_Pitch_Shifting-orange?style=for-the-badge"></a>
 
 <a href="https://github.com/vanowarna/audEng/wiki/Audio-Equalization-Design"><img alt="Static Badge" src="https://img.shields.io/badge/Audio_Equalization_Design-red?style=for-the-badge"></a>
 
-<a href="https://github.com/vanowarna/audEng/wiki/Frequency-Response-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Frequency_Response_Analysis-blue?style=for-the-badge"></a>
+⚠️ <a href="https://github.com/vanowarna/audEng/wiki/Frequency-Response-Analysis"><img alt="Static Badge" src="https://img.shields.io/badge/Frequency_Response_Analysis-blue?style=for-the-badge"></a>
 
-<a href="https://github.com/vanowarna/audEng/wiki/Impulse-Response-Measurement"><img alt="Static Badge" src="https://img.shields.io/badge/Impulse_Response_Measurement-blueviolet?style=for-the-badge"></a>
+⚠️ <a href="https://github.com/vanowarna/audEng/wiki/Impulse-Response-Measurement"><img alt="Static Badge" src="https://img.shields.io/badge/Impulse_Response_Measurement-blueviolet?style=for-the-badge"></a>
 
