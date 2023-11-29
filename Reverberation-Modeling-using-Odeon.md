@@ -11,8 +11,14 @@ ODEON serves as a comprehensive tool for modeling and analyzing the acoustic beh
 # Investigating the Impact of Room Geometry
 Room geometry, encompassing factors such as room dimensions, shape, and source-receiver placement, significantly influences reverberation. Through ODEON simulations, we can analyze how variations in room geometry affect T60, providing valuable insights for optimizing room acoustics.
 
+> Include billiards of both rooms
+
 # Understanding Material Properties and Sound Interaction
 The selection of materials for walls, ceilings, and floors plays a critical role in controlling reverberation. ODEON simulations allow us to evaluate the impact of different materials on sound reflection and absorption, enabling the design of acoustically balanced spaces.
+
+<p align="center"><img src="https://github.com/vanowarna/audEng/blob/main/images/acitivity_3_material_configuration.png" width="65%"></p>
+
+Material properties can be defined in Odeon software as shown in the above figure.
 
 # Modeling Acoustic Behavior for Various Room Shapes and Sizes
 ODEON's versatility extends to modeling the acoustic behavior of diverse room shapes and sizes. From compact offices to expansive concert halls, we can accurately predict reverberation characteristics for a wide range of room geometries, ensuring optimal acoustic design.
