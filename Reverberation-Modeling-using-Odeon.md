@@ -23,5 +23,8 @@ Material properties can be defined in Odeon software as shown in the above figur
 # Modeling Acoustic Behavior for Various Room Shapes and Sizes
 ODEON's versatility extends to modeling the acoustic behavior of diverse room shapes and sizes. From compact offices to expansive concert halls, we can accurately predict reverberation characteristics for a wide range of room geometries, ensuring optimal acoustic design.
 
+> Show sound source placement in both the figure
+> Show Acoustic properties calculated from both the figures
+
 # Conclusion
 ODEON proves to be an invaluable tool for reverberation modeling, providing insights into the impact of room geometry and material properties on acoustic behavior. By utilizing ODEON, we can effectively design spaces that deliver the desired acoustic experience, whether it's enhancing clarity in classrooms or creating a reverberant concert hall.
