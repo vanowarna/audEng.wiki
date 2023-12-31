@@ -10,9 +10,19 @@ The MATLAB code developed for this portfolio piece is designed to apply a three-
 
 Please find the MATLAB script from the below link <br><a href="https://github.com/vanowarna/audEng/blob/main/Activity%206/equalizer_v1.m"><img alt="Static Badge" src="https://img.shields.io/badge/MATLAB_Script-blue?style=for-the-badge"></a>
 
+
 # Results
 
-The result of the equalization process is visually represented through plots showing the frequency response of the audio before and after the application of the Jazz preset filters. The provided plot demonstrates the alterations in the audio spectrum, with specific boosts and cuts in the frequency bands corresponding to the Jazz genre's characteristic sound. This visual comparison serves as an objective means to evaluate the impact of the equalization settings applied to the audio signal.
+The equalization process has been carried out using three different genre-specific presets: Jazz, Pop, and Rock. The resulting frequency response plots for each preset provide a visual representation of the audio spectrum before and after the application of equalization. For the Jazz configuration, the plot illustrates slight alterations in the frequency bands that are characteristic of the genre, with particular emphasis on enhancing the warm and resonant tones typically found in Jazz music. Similarly, the frequency response plots for Pop and Rock presets show tailored changes to the audio signal that align with the expected sonic profiles of these genres. These plots serve to objectively demonstrate the effect of the applied equalization settings.
+
+## Results for the Jazz Preset
+<p align="center"><img src="https://github.com/vanowarna/audEng/blob/main/Activity%206/equalizer_response_jazz.png" width="50%"></p>
+
+## Results for the Pop Preset
+<p align="center"><img src="https://github.com/vanowarna/audEng/blob/main/Activity%206/equalizer_response_pop.png" width="50%"></p>
+
+## Results for the Rock Preset
+<p align="center"><img src="https://github.com/vanowarna/audEng/blob/main/Activity%206/equalizer_response_rock.png" width="50%"></p>
 
 # Conclusion
 
